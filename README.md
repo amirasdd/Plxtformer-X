@@ -1,1 +1,1 @@
-Plxtformer X is an Open-Source Construct 3 game made by: amirasdd and blvd9 (Its a demo)
+Plxtformer X is an Open-Source Construct 3 game made by: blvd9 , co creator amirasdd (Its a demo)
